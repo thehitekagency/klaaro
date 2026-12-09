@@ -25,6 +25,6 @@ Klaaro brings an entire content operation into one place: projects, files, creat
 - Live and in production
 
 ---
-Project by [The Hitek Agency](https://thehitekagency.com) — a Houston-based software development company.
+Project by [The Hitek Agency](https://thehitekagency.com) — a Houston-based software development company........................
 
 
